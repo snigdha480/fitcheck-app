@@ -3,7 +3,7 @@
 FitCheck is a responsive single-page web application built with **React** and **Vite** that helps users manage their fitness routines, log daily workouts, track active minutes, and maintain daily workout streaks.
 
 ## Live Demo & Repository
-- **Live Deployment:** Add your Vercel URL here (e.g., `https://fitcheck-app.vercel.app`)
+- **Live Deployment:** Add your Vercel URL here (https://fitcheck-app-kappa.vercel.app/)
 - **GitHub Repository:** `https://github.com/snigdha480/fitcheck-app`
 
 ## Features
